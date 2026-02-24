@@ -1,0 +1,1 @@
+export default function Settings(){return <div className="space-y-3"><h1 className="text-2xl font-semibold">Settings & Personalization</h1><div className="card">Tone, pace, warmth, objection emphasis, session length, max objections, enterprise controls.</div></div>}

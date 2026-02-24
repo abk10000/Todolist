@@ -1,0 +1,1 @@
+export default function Support(){return <div className="space-y-3"><h1 className="text-2xl font-semibold">Help & Support</h1><div className="card">Knowledge base and troubleshooting for mic/STT/TTS.</div><div className="card"><textarea className="input h-32" placeholder="Support request"/><button className="btn mt-2">Send with diagnostics</button></div></div>}

@@ -1,0 +1,2 @@
+const drills = ['Price objection','ROI proof','Timeline','Authority','Send me an email','Competitor comparison','Trust building','Buying signals probing'];
+export default function Drills(){return <div className="space-y-3"><h1 className="text-2xl font-semibold">Drill Library</h1><div className="grid md:grid-cols-2 gap-3">{drills.map(d=><div key={d} className="card"><h2 className="font-medium">{d}</h2><p className="text-sm text-slate-300">Setup, objective, constraints, targeted rubric.</p></div>)}</div><div className="card">Custom drill builder placeholder.</div></div>}
