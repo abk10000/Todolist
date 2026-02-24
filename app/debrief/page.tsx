@@ -1,0 +1,1 @@
+export default function Debrief() { return <div className="space-y-4"><h1 className="text-2xl font-semibold">Debrief & Review</h1><div className="card">Narrative coaching summary + scored rubric + brutally honest recommendations.</div><div className="card">Annotated transcript with timestamps and notes, download/export/share.</div></div>; }
